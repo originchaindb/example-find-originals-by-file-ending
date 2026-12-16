@@ -1,0 +1,14 @@
+[
+  {
+    "id": "A",
+    "body": "portrait.raw"
+  },
+  {
+    "id": "B",
+    "body": "raw_notes.txt"
+  },
+  {
+    "id": "C",
+    "body": "coast.raw"
+  }
+]
