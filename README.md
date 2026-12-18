@@ -1,6 +1,6 @@
 # Find originals by file ending
 
-**Photography studios** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3304) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#find-originals-by-file-ending)
+**Photography studios** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3304)
 
 **Which files are camera originals?** A photographer wants the original files before editing. A note about raw images can share the same letters as an actual photo.
 
